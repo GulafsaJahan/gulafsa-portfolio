@@ -1,0 +1,14 @@
+[
+  {
+    "userId": "abc",
+    "password": "1234",
+    "name": "abc",
+    "createdAt": "2026-12-17T07:15:58.402Z"
+  },
+  {
+    "userId": "user",
+    "password": "User@123",
+    "name": "User",
+    "createdAt": "2026-12-17T07:19:53.753Z"
+  }
+]
